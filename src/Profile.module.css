@@ -1,0 +1,81 @@
+/* Profile Page */
+.profileContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1c1c1c, #292929);
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  padding: 20px;
+}
+
+.profileCard {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  width: 350px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.profileCard:hover {
+  transform: scale(1.03);
+}
+
+.profileCard h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.profileCard p {
+  font-size: 16px;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.logoutButton {
+  background: #ff4d4d;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.logoutButton:hover {
+  background: #ff3333;
+  transform: scale(1.05);
+}
+
+/* Back to Login */
+.notAuthContainer {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.notAuthContainer h2 {
+  font-size: 22px;
+  color: #ff4d4d;
+}
+
+.notAuthContainer a {
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+  border-bottom: 2px solid #ff4d4d;
+  padding-bottom: 3px;
+  transition: all 0.3s;
+}
+
+.notAuthContainer a:hover {
+  color: #ff4d4d;
+  border-bottom-color: #fff;
+}
